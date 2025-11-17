@@ -1,4 +1,4 @@
-module github.com/stergiotis/boxer
+module github.com/h423l-dev/boxer
 
 go 1.25.4
 

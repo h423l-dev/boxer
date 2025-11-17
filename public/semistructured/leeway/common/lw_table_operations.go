@@ -4,12 +4,12 @@ import (
 	"bytes"
 
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	canonicaltypes2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	encodingaspects2 "github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/useaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/valueaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	canonicaltypes2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	encodingaspects2 "github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/valueaspects"
 )
 
 type TableOperations struct {

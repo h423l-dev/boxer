@@ -1,7 +1,7 @@
 package ast
 
 import (
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/grammar"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/grammar"
 	"strings"
 )
 

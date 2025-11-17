@@ -9,9 +9,9 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/cbor"
-	"github.com/stergiotis/boxer/public/semistructured/cbor/builder"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/cbor"
+	"github.com/h423l-dev/boxer/public/semistructured/cbor/builder"
 	"github.com/zeebo/xxh3"
 )
 

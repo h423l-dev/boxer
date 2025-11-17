@@ -1,8 +1,8 @@
 package runtime
 
 import (
-	"github.com/stergiotis/boxer/public/generic"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/generic"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 var AccelEstimatedInitialLength = 128

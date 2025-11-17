@@ -7,11 +7,11 @@ import (
 	"github.com/apache/arrow-go/v18/arrow/array"
 	"github.com/apache/arrow-go/v18/arrow/ipc"
 	"github.com/apache/arrow-go/v18/arrow/memory"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/useaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects"
 )
 
 // FIXME make this an et7 table

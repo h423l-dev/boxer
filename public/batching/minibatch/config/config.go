@@ -3,8 +3,8 @@ package config
 import (
 	"time"
 
-	"github.com/stergiotis/boxer/public/batching/minibatch"
-	"github.com/stergiotis/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/batching/minibatch"
+	"github.com/h423l-dev/boxer/public/config"
 
 	"github.com/urfave/cli/v2"
 )

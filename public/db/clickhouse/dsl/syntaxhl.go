@@ -8,9 +8,9 @@ import (
 
 	"github.com/antlr4-go/antlr/v4"
 	mutablestring "github.com/philip-peterson/go-mutablestring"
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/grammar"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/parsing/antlr4utils"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/grammar"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/parsing/antlr4utils"
 	"github.com/yassinebenaid/godump"
 )
 

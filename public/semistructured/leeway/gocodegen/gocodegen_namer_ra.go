@@ -3,10 +3,10 @@ package gocodegen
 import (
 	"fmt"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 	"golang.org/x/exp/constraints"
 )
 

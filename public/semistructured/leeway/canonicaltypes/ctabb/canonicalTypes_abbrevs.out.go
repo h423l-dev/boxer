@@ -1,8 +1,8 @@
-// Code generated; Leeway CT (github.com/stergiotis/boxer/public/app) DO NOT EDIT.
+// Code generated; Leeway CT (github.com/h423l-dev/boxer/public/app) DO NOT EDIT.
 
 package ctabb
 
-import "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
+import "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
 
 var U8 = canonicaltypes.MachineNumericTypeAstNode{BaseType: 'u', Width: 8, ByteOrderModifier: 0, ScalarModifier: 0}
 var I8 = canonicaltypes.MachineNumericTypeAstNode{BaseType: 'i', Width: 8, ByteOrderModifier: 0, ScalarModifier: 0}

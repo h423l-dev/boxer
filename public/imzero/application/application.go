@@ -15,11 +15,11 @@ import (
 
 	"github.com/rs/zerolog/log"
 
-	"github.com/stergiotis/boxer/public/fffi/runtime"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/fffi/runtime"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/nerdfont"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 var CurrentApplication *Application

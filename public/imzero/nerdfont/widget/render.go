@@ -4,9 +4,9 @@ package widget
 
 import (
 	"fmt"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont"
-	"github.com/stergiotis/boxer/public/logical"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/nerdfont"
+	"github.com/h423l-dev/boxer/public/logical"
 )
 
 func MakeIconPickRender(iconFont imgui.ImFontPtr) func() {

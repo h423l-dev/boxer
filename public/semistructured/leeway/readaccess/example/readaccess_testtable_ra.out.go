@@ -1,4 +1,4 @@
-// Code generated; Leeway readaccess (github.com/stergiotis/boxer/public/semistructured/leeway/readaccess.test) DO NOT EDIT.
+// Code generated; Leeway readaccess (github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess.test) DO NOT EDIT.
 
 package example
 
@@ -11,12 +11,12 @@ import (
 	"github.com/apache/arrow-go/v18/arrow"
 	"github.com/apache/arrow-go/v18/arrow/array"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/readaccess/fatruntime"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/readaccess/runtime"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/useaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess/fatruntime"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess/runtime"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects"
 	"iter"
 	"slices"
 	"time"

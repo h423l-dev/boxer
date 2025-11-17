@@ -3,7 +3,7 @@ package ea
 import (
 	"io"
 
-	"github.com/stergiotis/boxer/public/ea"
+	"github.com/h423l-dev/boxer/public/ea"
 )
 
 type MessageReader interface {

@@ -3,7 +3,7 @@ package dsl
 import (
 	"testing"
 
-	"github.com/stergiotis/boxer/public/parsing/antlr4utils"
+	"github.com/h423l-dev/boxer/public/parsing/antlr4utils"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

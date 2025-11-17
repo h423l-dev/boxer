@@ -5,13 +5,13 @@ import (
 	"math/rand/v2"
 
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/sample"
-	encodingaspects2 "github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	useaspects2 "github.com/stergiotis/boxer/public/semistructured/leeway/useaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/valueaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/sample"
+	encodingaspects2 "github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	useaspects2 "github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/valueaspects"
 )
 
 func generateExampleAspects(rnd *rand.Rand, nAspectsMax int) (r useaspects2.AspectSet) {

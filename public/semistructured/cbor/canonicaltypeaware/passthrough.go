@@ -4,7 +4,7 @@ import (
 	"hash"
 	"time"
 
-	"github.com/stergiotis/boxer/public/semistructured/cbor"
+	"github.com/h423l-dev/boxer/public/semistructured/cbor"
 )
 
 type PassthroughEncoder[T cbor.FullEncoderI] struct {

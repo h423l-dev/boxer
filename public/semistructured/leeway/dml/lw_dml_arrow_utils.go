@@ -5,7 +5,7 @@ import (
 	"github.com/apache/arrow-go/v18/arrow/ipc"
 	"github.com/apache/arrow-go/v18/parquet/pqarrow"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 func WriteArrowRecords[E TransferRecordsI](ent E, records []arrow.Record, w *ipc.FileWriter, w2 *pqarrow.FileWriter) (recordsOut []arrow.Record, err error) {

@@ -3,12 +3,12 @@ package codegen
 import (
 	"fmt"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/observability/vcs"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/vcs"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
 )
 
 var CodeGeneratorName = "Leeway CT (" + vcs.ModuleInfo() + ")"
@@ -70,7 +70,7 @@ func generateStringType(baseType canonicaltypes.BaseTypeStringE, widthModifier c
 				}
 				if dict {
 					imports = []string{
-						"github.com/stergiotis/boxer/public/unsafeperf",
+						"github.com/h423l-dev/boxer/public/unsafeperf",
 					}
 				}
 			}

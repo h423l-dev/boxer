@@ -4,8 +4,8 @@ import (
 	"strings"
 
 	"github.com/apache/arrow-go/v18/arrow"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/golang"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/golang"
 )
 
 type TechnologySpecificBuilderI interface {

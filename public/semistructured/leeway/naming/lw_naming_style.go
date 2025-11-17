@@ -10,8 +10,8 @@ import (
 	"github.com/ettle/strcase"
 	"github.com/go-json-experiment/json"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 const SnakeCaseSeparator = '_'

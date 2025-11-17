@@ -2,7 +2,7 @@
 
 package imcolortextedit
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/h423l-dev/boxer/public/imzero/imgui"
 
 func NewImColorEditorForeignPtr() (ptr ImColorEditorForeignPtr) {
 	_ = `ptr = (uintptr_t)(new TextEditor())`

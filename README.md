@@ -1,4 +1,4 @@
-# boxer [![Go Reference](https://pkg.go.dev/badge/github.com/stergiotis/boxer.svg)](https://pkg.go.dev/github.com/stergiotis/boxer) [![Go Report Card](https://goreportcard.com/badge/github.com/stergiotis/boxer)](https://goreportcard.com/report/github.com/stergiotis/boxer)
+# boxer [![Go Reference](https://pkg.go.dev/badge/github.com/h423l-dev/boxer.svg)](https://pkg.go.dev/github.com/h423l-dev/boxer) [![Go Report Card](https://goreportcard.com/badge/github.com/h423l-dev/boxer)](https://goreportcard.com/report/github.com/h423l-dev/boxer)
 Go packages helping to win by K.O. when fighting cross-cutting concerns.
 
 ## Goals
@@ -11,7 +11,7 @@ Go packages helping to win by K.O. when fighting cross-cutting concerns.
 
 ## Installation
 ``
-go get github.com/stergiotis/boxer
+go get github.com/h423l-dev/boxer
 ``
 
 ## Maturity
@@ -63,7 +63,7 @@ Ideally the package name (innermost folder) is discriminative enough to facilita
 Currently, no third-party contributions are accepted.
 
 ## AI Codegen Declaration
-All code and documentation in this repository is human generated, [boxer](https://github.com/stergiotis/boxer) does not contain LLM generated code or documentation.
+All code and documentation in this repository is human generated, [boxer](https://github.com/h423l-dev/boxer) does not contain LLM generated code or documentation.
 
 ## License
 The MIT License (MIT) 2023-2025 - [Panos Stergiotis](https://github.com/stergiotis/). See [LICENSE](LICENSE) for the full license text.

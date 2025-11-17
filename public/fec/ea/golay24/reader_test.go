@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/stergiotis/boxer/public/ea"
+	"github.com/h423l-dev/boxer/public/ea"
 )
 
 func TestPebbleReader24Fuzzing(t *testing.T) {

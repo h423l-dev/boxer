@@ -4,12 +4,12 @@ import (
 	"iter"
 
 	"github.com/antlr4-go/antlr/v4"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/ast"
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/grammar"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/parsing/antlr4utils"
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/ast"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/grammar"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/parsing/antlr4utils"
 	"golang.org/x/exp/maps"
 )
 

@@ -9,7 +9,7 @@ import (
 
 	"github.com/apache/arrow-go/v18/arrow"
 	"github.com/apache/arrow-go/v18/arrow/memory"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/readaccess/runtime"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess/runtime"
 	"github.com/stretchr/testify/require"
 )
 

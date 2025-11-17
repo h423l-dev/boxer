@@ -4,10 +4,10 @@ import (
 	"strconv"
 
 	"github.com/antlr4-go/antlr/v4"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/parsing/antlr4utils"
-	grammar2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/grammar"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/parsing/antlr4utils"
+	grammar2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/grammar"
 )
 
 type resetableLexerI interface {

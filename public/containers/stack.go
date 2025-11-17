@@ -1,7 +1,7 @@
 package containers
 
 import (
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type Stack[T any] struct {

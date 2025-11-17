@@ -5,12 +5,12 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/arrow"
-	encodingaspects2 "github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/arrow"
+	encodingaspects2 "github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 )
 
 func GenerateArrowSchemaFactory(b *strings.Builder, tableName naming.StylableName, ir *common.IntermediateTableRepresentation, namingConvention common.NamingConventionI, tableRowConfig common.TableRowConfigE, clsNamer GoClassNamerI) (err error) {

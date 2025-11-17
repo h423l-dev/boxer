@@ -1,10 +1,10 @@
 package mapping
 
 import (
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/ctabb"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	enchint "github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/ctabb"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	enchint "github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
 )
 
 func LoadJsonMapping(manip common.TableManipulatorFluidI) {

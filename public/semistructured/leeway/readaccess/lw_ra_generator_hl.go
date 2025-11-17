@@ -5,13 +5,13 @@ import (
 	"go/format"
 	"strings"
 
-	"github.com/stergiotis/boxer/public/code/synthesis/golang"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/gocodegen"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/unsafeperf"
+	"github.com/h423l-dev/boxer/public/code/synthesis/golang"
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/gocodegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/unsafeperf"
 )
 
 func NewGoCodeGeneratorDriver(namingConvention common.NamingConventionI, tech common.TechnologySpecificGeneratorI, fatRuntime bool) *GeneratorDriver {
@@ -71,9 +71,9 @@ func (inst *GeneratorDriver) GenerateGoClasses(packageName string, tableName nam
 		"time", // FIXME
 		"github.com/apache/arrow-go/v18/arrow",
 		"github.com/apache/arrow-go/v18/arrow/array",
-		"github.com/stergiotis/boxer/public/semistructured/leeway/readaccess/runtime",
-		"github.com/stergiotis/boxer/public/semistructured/leeway/naming",
-		"github.com/stergiotis/boxer/public/observability/eh/eb",
+		"github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess/runtime",
+		"github.com/h423l-dev/boxer/public/semistructured/leeway/naming",
+		"github.com/h423l-dev/boxer/public/observability/eh/eb",
 		"github.com/rs/zerolog/log",
 	} {
 		err = addImport(imp)
@@ -85,10 +85,10 @@ func (inst *GeneratorDriver) GenerateGoClasses(packageName string, tableName nam
 
 	if inst.fatRuntime {
 		for _, imp := range []string{
-			"github.com/stergiotis/boxer/public/semistructured/leeway/common",
-			"github.com/stergiotis/boxer/public/semistructured/leeway/naming",
-			"github.com/stergiotis/boxer/public/semistructured/leeway/useaspects",
-			"github.com/stergiotis/boxer/public/semistructured/leeway/readaccess/fatruntime",
+			"github.com/h423l-dev/boxer/public/semistructured/leeway/common",
+			"github.com/h423l-dev/boxer/public/semistructured/leeway/naming",
+			"github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects",
+			"github.com/h423l-dev/boxer/public/semistructured/leeway/readaccess/fatruntime",
 		} {
 			err = addImport(imp)
 			if err != nil {

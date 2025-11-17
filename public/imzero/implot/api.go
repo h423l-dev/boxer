@@ -2,7 +2,7 @@
 
 package implot
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/h423l-dev/boxer/public/imzero/imgui"
 
 func MakeImPlotRect(xmin float64, xmax float64, ymin float64, ymax float64) ImPlotRect {
 	return ImPlotRect{xmin, xmax, ymin, ymax}

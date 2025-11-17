@@ -2,7 +2,7 @@
 
 package imgui
 
-//import "github.com/stergiotis/boxer/public/imzero/utils"
+//import "github.com/h423l-dev/boxer/public/imzero/utils"
 
 func PushFont(font ImFontPtr) {
 	_ = `ImGui::PushFont((ImFont*)font);`

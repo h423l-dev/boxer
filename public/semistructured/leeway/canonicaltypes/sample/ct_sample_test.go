@@ -3,7 +3,7 @@ package sample
 import (
 	"testing"
 
-	"github.com/stergiotis/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/containers"
 	"github.com/stretchr/testify/require"
 	"github.com/yassinebenaid/godump"
 )

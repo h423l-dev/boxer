@@ -8,13 +8,13 @@ import (
 	"github.com/ettle/strcase"
 	"github.com/go-json-experiment/json"
 	"github.com/go-json-experiment/json/jsontext"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	canonicaltypes2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/codegen"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	ddl2 "github.com/stergiotis/boxer/public/semistructured/leeway/ddl"
-	encodingaspects2 "github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	canonicaltypes2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/codegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	ddl2 "github.com/h423l-dev/boxer/public/semistructured/leeway/ddl"
+	encodingaspects2 "github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
 )
 
 type TechnologySpecificCodeGenerator struct {

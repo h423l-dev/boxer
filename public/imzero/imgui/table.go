@@ -2,7 +2,7 @@
 
 package imgui
 
-import "github.com/stergiotis/boxer/public/logical"
+import "github.com/h423l-dev/boxer/public/logical"
 
 // TableNextColumnS Caches column visibility to prevent fffi roundtrip in native TableNextColumn.
 func TableNextColumnS(isVisibleStore *logical.Tristate) (visible bool) {

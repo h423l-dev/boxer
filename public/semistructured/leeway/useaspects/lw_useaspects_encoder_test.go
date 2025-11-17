@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 	"github.com/stretchr/testify/require"
 )
 

@@ -1,8 +1,8 @@
 package ddl
 
 import (
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/sample"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/sample"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
 )
 
 type CoverageResult struct {

@@ -7,7 +7,7 @@ import (
 	"github.com/apache/arrow-go/v18/arrow"
 	"github.com/apache/arrow-go/v18/arrow/ipc"
 	"github.com/apache/arrow-go/v18/arrow/memory"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/dml/example"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/dml/example"
 	"github.com/stretchr/testify/require"
 )
 

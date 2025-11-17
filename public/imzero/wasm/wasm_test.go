@@ -1,13 +1,14 @@
 package wasm
 
 import (
-	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/observability/logging"
-	"github.com/tetratelabs/wazero"
 	"os"
 	"testing"
+
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/logging"
+	"github.com/rs/zerolog/log"
+	"github.com/tetratelabs/wazero"
 )
 
 func init() {

@@ -6,12 +6,12 @@ import (
 	"github.com/rs/zerolog/log"
 	cli "github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/config"
-	"github.com/stergiotis/boxer/public/ea"
-	ea2 "github.com/stergiotis/boxer/public/fec/ea"
-	"github.com/stergiotis/boxer/public/fec/ea/golay24"
-	"github.com/stergiotis/boxer/public/fec/ea/passthrough"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/ea"
+	ea2 "github.com/h423l-dev/boxer/public/fec/ea"
+	"github.com/h423l-dev/boxer/public/fec/ea/golay24"
+	"github.com/h423l-dev/boxer/public/fec/ea/passthrough"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type AlgorithmE uint16

@@ -6,17 +6,17 @@ import (
 	"strings"
 
 	"github.com/ettle/strcase"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/observability/vcs"
-	canonicaltypes2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/codegen"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/golang"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/dml/runtime"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/gocodegen"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/vcs"
+	canonicaltypes2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/codegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/golang"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/dml/runtime"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/gocodegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 )
 
 var CodeGeneratorName = "Leeway DML (" + vcs.ModuleInfo() + ")"
@@ -1628,7 +1628,7 @@ func (inst *GoClassBuilder) ComposeGoImports(ir *common.IntermediateTableReprese
 			}
 		}
 	}
-	for _, im := range []string{"slices", "github.com/stergiotis/boxer/public/observability/eh"} {
+	for _, im := range []string{"slices", "github.com/h423l-dev/boxer/public/observability/eh"} {
 		_, err = fmt.Fprintf(b, "\t%q\n", im)
 		if err != nil {
 			return

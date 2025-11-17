@@ -1,6 +1,6 @@
 package porteddemo
 
-import "github.com/stergiotis/boxer/public/imzero/implot"
+import "github.com/h423l-dev/boxer/public/imzero/implot"
 
 func MakeInfLinesDemo() (r Demofunc) {
 	vals := []float32{0.25, 0.5, 0.75}

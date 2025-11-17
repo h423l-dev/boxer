@@ -3,8 +3,8 @@
 package demo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/application"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont/widget"
+	"github.com/h423l-dev/boxer/public/imzero/application"
+	"github.com/h423l-dev/boxer/public/imzero/nerdfont/widget"
 )
 
 func MakeNerdfontDemo(app *application.Application) func() {

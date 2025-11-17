@@ -1,10 +1,10 @@
 package common
 
 import (
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/valueaspects"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/valueaspects"
 )
 
 func (inst *TableDescDto) GetPlainItemCount(itemType PlainItemTypeE) (n int) {

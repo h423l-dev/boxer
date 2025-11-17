@@ -7,7 +7,7 @@ import (
 	"iter"
 	"slices"
 
-	"github.com/stergiotis/boxer/public/containers/co"
+	"github.com/h423l-dev/boxer/public/containers/co"
 	"golang.org/x/exp/constraints"
 )
 

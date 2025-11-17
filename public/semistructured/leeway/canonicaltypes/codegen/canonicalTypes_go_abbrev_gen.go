@@ -6,9 +6,9 @@ import (
 	"strings"
 
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/code/synthesis/golang"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/sample"
+	"github.com/h423l-dev/boxer/public/code/synthesis/golang"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/sample"
 	"github.com/stoewer/go-strcase"
 )
 

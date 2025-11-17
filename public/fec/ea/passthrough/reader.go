@@ -1,9 +1,9 @@
 package passthrough
 
 import (
-	"github.com/stergiotis/boxer/public/ea"
-	ea3 "github.com/stergiotis/boxer/public/fec/ea"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/ea"
+	ea3 "github.com/h423l-dev/boxer/public/fec/ea"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type PassthroughReader struct {

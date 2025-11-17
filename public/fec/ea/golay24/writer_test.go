@@ -5,12 +5,12 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/stergiotis/boxer/public/fec/anchor"
+	"github.com/h423l-dev/boxer/public/fec/anchor"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/stergiotis/boxer/public/ea"
-	"github.com/stergiotis/boxer/public/fec/code/golay24"
+	"github.com/h423l-dev/boxer/public/ea"
+	"github.com/h423l-dev/boxer/public/fec/code/golay24"
 )
 
 func TestPebbleWriter24Padding4(t *testing.T) {

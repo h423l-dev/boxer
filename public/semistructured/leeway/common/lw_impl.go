@@ -2,8 +2,8 @@ package common
 
 import (
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
 )
 
 var ErrUnhandledRole = eh.Errorf("unhandled role")

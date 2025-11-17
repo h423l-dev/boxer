@@ -3,9 +3,9 @@
 package demo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/application"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont"
+	"github.com/h423l-dev/boxer/public/imzero/application"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/nerdfont"
 )
 
 var render func()

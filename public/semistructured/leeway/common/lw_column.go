@@ -3,10 +3,10 @@ package common
 import (
 	"strings"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
-	canonicaltypes2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	canonicaltypes2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 )
 
 func (inst TaggedValuesSection) IsValid() bool {

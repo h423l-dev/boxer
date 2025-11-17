@@ -5,9 +5,9 @@ import (
 
 	"github.com/rs/zerolog/log"
 
-	"github.com/stergiotis/boxer/public/fec/code/golay24"
-	ea2 "github.com/stergiotis/boxer/public/fec/ea"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/fec/code/golay24"
+	ea2 "github.com/h423l-dev/boxer/public/fec/ea"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type stateE int

@@ -3,8 +3,8 @@ package readaccess
 import (
 	"strings"
 
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/golang"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/golang"
 )
 
 type GoClassBuilder struct {

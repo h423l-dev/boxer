@@ -5,12 +5,12 @@ import (
 	"strings"
 	"testing"
 
-	common2 "github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	ddl2 "github.com/stergiotis/boxer/public/semistructured/leeway/ddl"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/arrow"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/clickhouse"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/mapping"
+	common2 "github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	ddl2 "github.com/h423l-dev/boxer/public/semistructured/leeway/ddl"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/arrow"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/clickhouse"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/mapping"
 	"github.com/stretchr/testify/require"
 )
 

@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 	"github.com/stretchr/testify/require"
 )
 
@@ -14,9 +14,9 @@ func TestCanonicalAspectEnum(t *testing.T) {
 	require.EqualValues(t, len(AllAspects), int(MaxAspectExcl))
 	m := make([]string, 0, len(AllAspects))
 	for i := AspectE(0); i < MaxAspectExcl; i++ {
-		require.False(t, slices.Contains(m, i.String()),i.String())
+		require.False(t, slices.Contains(m, i.String()), i.String())
 		m = append(m, i.String())
-		require.True(t,naming.StylableName(i.String()).IsValid(), i.String())
+		require.True(t, naming.StylableName(i.String()).IsValid(), i.String())
 	}
 }
 func TestCanonicalAspectCoder(t *testing.T) {

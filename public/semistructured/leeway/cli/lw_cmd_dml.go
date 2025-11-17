@@ -4,13 +4,13 @@ import (
 	"os"
 
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/ddl/clickhouse"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/dml"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/gocodegen"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/ddl/clickhouse"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/dml"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/gocodegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 	"github.com/urfave/cli/v2"
 )
 

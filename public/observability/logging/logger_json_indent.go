@@ -5,8 +5,8 @@ import (
 
 	"github.com/go-json-experiment/json"
 	"github.com/go-json-experiment/json/jsontext"
-	"github.com/stergiotis/boxer/public/ea"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/ea"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type JsonIndentLogger struct {

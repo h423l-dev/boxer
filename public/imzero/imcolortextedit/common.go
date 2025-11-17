@@ -3,7 +3,7 @@ package imcolortextedit
 import (
 	"github.com/rs/zerolog/log"
 
-	"github.com/stergiotis/boxer/public/fffi/runtime"
+	"github.com/h423l-dev/boxer/public/fffi/runtime"
 )
 
 type ImColorEditor struct {

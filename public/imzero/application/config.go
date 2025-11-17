@@ -6,7 +6,7 @@ import (
 
 	"github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/config"
 )
 
 type ImZeroSkiaClientConfig struct {

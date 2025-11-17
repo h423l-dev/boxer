@@ -11,11 +11,11 @@ rm -f "$outfile"
 mkdir -p "$IMZERO_CPP_BINDING_DIR/imcolortextedit"
 ./build.sh
 ./main generateFffiCode --idlBuildTag fffi_idl_code \
-	                --idlPackagePattern github.com/stergiotis/boxer/public/imzero/imcolortextedit \
+	                --idlPackagePattern github.com/h423l-dev/boxer/public/imzero/imcolortextedit \
 	                --goOutputFile "$outfile" \
 	                --interfaceOutputFile "imcolortextedit.interface.out.cbor" \
 	                --funcProcIdOffset 3000 \
-			            --goCodeProlog $'import "github.com/stergiotis/boxer/public/imzero/imgui"\n' \
+			            --goCodeProlog $'import "github.com/h423l-dev/boxer/public/imzero/imgui"\n' \
 			            --cppOutputFile "$IMZERO_CPP_BINDING_DIR/imcolortextedit/dispatch.h" 2>&1 | ./main cbor diag
 cd "$here"
 rm -f ../../../public/imzero/imcolortextedit/*.out.go

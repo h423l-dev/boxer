@@ -5,8 +5,8 @@ package demo
 import (
 	"crypto/rand"
 
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/utils"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/utils"
 )
 
 func MakeHexEditorDemo() func() {

@@ -10,7 +10,7 @@ import (
 	"github.com/pkg/errors"
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/internal/3rdParty/errorhandling"
+	"github.com/h423l-dev/boxer/internal/3rdParty/errorhandling"
 )
 
 type FrameTypeE uint8

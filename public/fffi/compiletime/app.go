@@ -9,13 +9,13 @@ import (
 	"syscall"
 
 	"github.com/rs/zerolog/log"
-	cbor2 "github.com/stergiotis/boxer/public/semistructured/cbor"
+	cbor2 "github.com/h423l-dev/boxer/public/semistructured/cbor"
 	"github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/config"
-	"github.com/stergiotis/boxer/public/fffi/runtime"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/fffi/runtime"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 type generatorApp struct {

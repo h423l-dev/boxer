@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/stergiotis/boxer/public/functional"
+	"github.com/h423l-dev/boxer/public/functional"
 	"github.com/stretchr/testify/require"
 )
 

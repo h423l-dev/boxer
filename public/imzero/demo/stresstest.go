@@ -2,7 +2,7 @@
 
 package demo
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/h423l-dev/boxer/public/imzero/imgui"
 
 func RenderFffiBestCaseDemo(n int) {
 	for i := 0; i < n; i++ {

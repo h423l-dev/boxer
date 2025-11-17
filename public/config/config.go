@@ -3,7 +3,7 @@ package config
 import (
 	cli "github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type NameTransformFunc func(name string) (newName string)

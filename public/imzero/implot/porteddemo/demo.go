@@ -1,7 +1,7 @@
 package porteddemo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
 )
 
 type Demofunc func()

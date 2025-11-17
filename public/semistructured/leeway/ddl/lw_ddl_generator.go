@@ -2,13 +2,13 @@ package ddl
 
 import (
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/compiletimeflags"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/observability/vcs"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/compiletimeflags"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/vcs"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
 )
 
 var CodeGeneratorName = "ET7 DDL (" + vcs.ModuleInfo() + ")"

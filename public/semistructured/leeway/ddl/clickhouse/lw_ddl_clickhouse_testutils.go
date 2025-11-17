@@ -3,7 +3,7 @@ package clickhouse
 import (
 	"os"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 func GetClickHouseBinaryPath() (path string, err error) {

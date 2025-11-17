@@ -5,7 +5,7 @@ package logging
 
 import (
 	cbor2 "github.com/fxamacker/cbor/v2"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 func UnmarshallZerologMsg(msg []byte) (v interface{}, err error) {

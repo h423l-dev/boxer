@@ -7,15 +7,15 @@ import (
 
 	"github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/config"
-	"github.com/stergiotis/boxer/public/fffi/runtime"
-	"github.com/stergiotis/boxer/public/imzero/application"
-	"github.com/stergiotis/boxer/public/imzero/imcolortextedit"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
-	"github.com/stergiotis/boxer/public/imzero/widgets/gostats"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/fffi/runtime"
+	"github.com/h423l-dev/boxer/public/imzero/application"
+	"github.com/h423l-dev/boxer/public/imzero/imcolortextedit"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/implot"
+	"github.com/h423l-dev/boxer/public/imzero/widgets/gostats"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 func NewCommand() *cli.Command {

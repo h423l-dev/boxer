@@ -5,7 +5,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 var ErrInvalidCodeGeneratorName = eh.Errorf("code generator name is invalid")

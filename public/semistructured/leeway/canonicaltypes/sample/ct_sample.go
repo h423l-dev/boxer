@@ -4,8 +4,8 @@ import (
 	"math/rand/v2"
 
 	"github.com/rs/zerolog/log"
-	canonicaltypes2 "github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/statespace/mixedradix"
+	canonicaltypes2 "github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/statespace/mixedradix"
 )
 
 var SampleScalarModifier = []canonicaltypes2.ScalarModifierE{canonicaltypes2.ScalarModifierNone, canonicaltypes2.ScalarModifierHomogenousArray, canonicaltypes2.ScalarModifierSet}

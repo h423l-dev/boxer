@@ -14,8 +14,8 @@ import (
 	"github.com/rs/zerolog/log"
 	"golang.org/x/tools/go/ast/astutil"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 type CodeTransformerFrontendGo struct {
@@ -264,7 +264,7 @@ const additionalImports = `
 `
 
 const defaultImports = `
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/h423l-dev/boxer/public/fffi/runtime"
 `
 
 func (inst *CodeTransformerFrontendGo) Emit(out io.Writer, preamble []byte) (n int, err error) {

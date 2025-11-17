@@ -1,9 +1,9 @@
 package gocodegen
 
 import (
-	"github.com/stergiotis/boxer/public/functional"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/common"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/functional"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/common"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
 )
 
 type GoClassNamerReadAccessI interface {

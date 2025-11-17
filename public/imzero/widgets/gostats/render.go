@@ -4,13 +4,14 @@ package gostats
 
 import (
 	"fmt"
-	"github.com/dustin/go-humanize"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
 	"math"
 	"runtime"
 	"strings"
 	"time"
+
+	"github.com/dustin/go-humanize"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/implot"
 )
 
 type LinearPieChartBuilder struct {

@@ -1,6 +1,6 @@
 package canonicaltypeaware
 
-import "github.com/stergiotis/boxer/public/semistructured/cbor"
+import "github.com/h423l-dev/boxer/public/semistructured/cbor"
 
 type EncoderI interface {
 	EncodeUint8(val uint8) (int, error)

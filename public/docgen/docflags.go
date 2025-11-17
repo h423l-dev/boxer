@@ -8,8 +8,8 @@ import (
 	"strings"
 
 	md "github.com/nao1215/markdown"
-	cli2 "github.com/stergiotis/boxer/public/hmi/cli"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	cli2 "github.com/h423l-dev/boxer/public/hmi/cli"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 	"github.com/urfave/cli/v2"
 )
 

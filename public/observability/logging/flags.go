@@ -10,9 +10,9 @@ import (
 
 	"github.com/fxamacker/cbor/v2"
 	gonanoid "github.com/matoous/go-nanoid/v2"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/observability/vcs"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/vcs"
 	"github.com/yassinebenaid/godump"
 
 	"github.com/rs/zerolog"

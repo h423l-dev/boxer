@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/stergiotis/boxer/public/unsafeperf"
+	"github.com/h423l-dev/boxer/public/unsafeperf"
 	"github.com/stretchr/testify/require"
 )
 

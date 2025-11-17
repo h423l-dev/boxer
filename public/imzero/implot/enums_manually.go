@@ -2,7 +2,7 @@
 
 package implot
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/h423l-dev/boxer/public/imzero/imgui"
 
 // ImPlotAutoCol Special color used to indicate that a color should be deduced automatically
 var ImPlotAutoCol = imgui.ImVec4{0.0, 0.0, 0.0, -1.0}

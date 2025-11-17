@@ -1,6 +1,6 @@
 package imgui
 
-import "github.com/stergiotis/boxer/public/logical"
+import "github.com/h423l-dev/boxer/public/logical"
 
 type ImGuiID uint32
 

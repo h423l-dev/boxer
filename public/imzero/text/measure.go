@@ -3,7 +3,7 @@ package text
 import (
 	"encoding/binary"
 	"github.com/scalalang2/golang-fifo/sieve"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
 	"math"
 	"time"
 )

@@ -7,12 +7,12 @@ import (
 	"strings"
 
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/config"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/containers/co"
-	cli2 "github.com/stergiotis/boxer/public/hmi/cli"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/config"
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/containers/co"
+	cli2 "github.com/h423l-dev/boxer/public/hmi/cli"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 	"github.com/urfave/cli/v2"
 )
 

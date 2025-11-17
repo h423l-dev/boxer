@@ -2,7 +2,7 @@ package logging
 
 import (
 	"github.com/rs/zerolog"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 func SetupZeroLog() {

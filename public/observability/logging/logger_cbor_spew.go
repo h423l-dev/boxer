@@ -4,7 +4,7 @@ import (
 	"io"
 
 	cbor2 "github.com/fxamacker/cbor/v2"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 	"github.com/yassinebenaid/godump"
 )
 

@@ -4,7 +4,7 @@ package identifier
 
 import (
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/compiletimeflags"
+	"github.com/h423l-dev/boxer/public/compiletimeflags"
 )
 
 var MaxTagValue TagValue = (1 << MaxTagWidth) - 1

@@ -52,7 +52,7 @@ cp "$implot_dir/xml/implot__internal_8h.xml" .
 
 enum_blacklist='ImPlotMarker'
 
-goImports=$'import . "github.com/stergiotis/boxer/public/imzero/imgui"\nvar _ = ImVec2(0)\n'
+goImports=$'import . "github.com/h423l-dev/boxer/public/imzero/imgui"\nvar _ = ImVec2(0)\n'
 xsltproc --stringparam apidefine "IMPLOT_API" "$xslt_dir/transform.xslt" namespaceImPlot.xml | xsltproc "$xslt_dir/semantics.xslt" - > namespaceImPlot2.xml
 xsltproc --stringparam blacklist "$enum_blacklist" --stringparam autoValueValue -1 --stringparam autoValueNameSuffix "_AUTO" --stringparam package $package --stringparam goImports "$goImports" --stringparam tags fffi_idl_code "$xslt_dir/enums.xslt" implot_8h.xml > enums_api.out.go
 xsltproc --stringparam blacklist "$enum_blacklist" --stringparam autoValueValue -1 --stringparam autoValueNameSuffix "_AUTO" --stringparam package $package --stringparam goImports "$goImports" --stringparam tags fffi_idl_code "$xslt_dir/enums.xslt" implot__internal_8h.xml > enums_internal.out.go

@@ -7,13 +7,13 @@ import (
 	"strings"
 
 	"github.com/fxamacker/cbor/v2"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/encodingaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/naming"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/useaspects"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/valueaspects"
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/encodingaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/naming"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/useaspects"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/valueaspects"
 )
 
 type IntermediateColumnScopeE string

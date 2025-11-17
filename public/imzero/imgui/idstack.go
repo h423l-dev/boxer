@@ -8,9 +8,9 @@ import (
 	"math/rand/v2"
 	"strconv"
 
+	"github.com/h423l-dev/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/unsafeperf"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/containers"
-	"github.com/stergiotis/boxer/public/unsafeperf"
 )
 
 type IdStack struct {

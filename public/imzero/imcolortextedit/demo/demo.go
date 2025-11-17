@@ -3,9 +3,9 @@
 package demo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/imcolortextedit"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/utils"
+	"github.com/h423l-dev/boxer/public/imzero/imcolortextedit"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/utils"
 )
 
 func MakeColorTextEditDemo() func() {

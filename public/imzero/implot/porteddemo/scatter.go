@@ -1,7 +1,7 @@
 package porteddemo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/implot"
+	"github.com/h423l-dev/boxer/public/imzero/implot"
 	"math/rand/v2"
 )
 

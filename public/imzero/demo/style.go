@@ -5,8 +5,8 @@ package demo
 import (
 	"reflect"
 
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/implot"
 	"github.com/yassinebenaid/godump"
 )
 

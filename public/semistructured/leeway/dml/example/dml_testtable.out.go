@@ -1,4 +1,4 @@
-// Code generated; Leeway DML (github.com/stergiotis/boxer/public/semistructured/leeway/dml.test) DO NOT EDIT.
+// Code generated; Leeway DML (github.com/h423l-dev/boxer/public/semistructured/leeway/dml.test) DO NOT EDIT.
 
 package example
 
@@ -9,9 +9,9 @@ import (
 	_ "github.com/apache/arrow-go/v18/arrow/ipc"
 	_ "github.com/apache/arrow-go/v18/arrow/math"
 	"github.com/apache/arrow-go/v18/arrow/memory"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/semistructured/leeway/dml/runtime"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/dml/runtime"
 	"slices"
 	"time"
 )

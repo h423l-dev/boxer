@@ -3,7 +3,7 @@ package cli
 import (
 	"os"
 
-	"github.com/stergiotis/boxer/public/semistructured/leeway/canonicaltypes/codegen"
+	"github.com/h423l-dev/boxer/public/semistructured/leeway/canonicaltypes/codegen"
 	"github.com/urfave/cli/v2"
 )
 

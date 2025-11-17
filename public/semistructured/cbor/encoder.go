@@ -9,7 +9,7 @@ import (
 	"net/netip"
 	"time"
 
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type MajorType uint8

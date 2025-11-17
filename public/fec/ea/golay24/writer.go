@@ -3,10 +3,10 @@ package golay24
 import (
 	"io"
 
-	"github.com/stergiotis/boxer/public/fec/anchor"
-	"github.com/stergiotis/boxer/public/fec/code/golay24"
-	"github.com/stergiotis/boxer/public/fec/ea"
-	"github.com/stergiotis/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/fec/anchor"
+	"github.com/h423l-dev/boxer/public/fec/code/golay24"
+	"github.com/h423l-dev/boxer/public/fec/ea"
+	"github.com/h423l-dev/boxer/public/observability/eh"
 )
 
 type writerStateE int

@@ -6,12 +6,12 @@ import (
 
 	"github.com/antlr4-go/antlr/v4"
 	"github.com/rs/zerolog/log"
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/ast"
-	"github.com/stergiotis/boxer/public/db/clickhouse/dsl/grammar"
-	"github.com/stergiotis/boxer/public/ea"
-	"github.com/stergiotis/boxer/public/observability/eh"
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
-	"github.com/stergiotis/boxer/public/parsing/antlr4utils"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/ast"
+	"github.com/h423l-dev/boxer/public/db/clickhouse/dsl/grammar"
+	"github.com/h423l-dev/boxer/public/ea"
+	"github.com/h423l-dev/boxer/public/observability/eh"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/parsing/antlr4utils"
 )
 
 func parseSql(sql string, errL antlr.ErrorListener, errStrategy antlr.ErrorStrategy) (parser *grammar.ClickHouseParser, parseTree *grammar.QueryStmtContext, err error) {

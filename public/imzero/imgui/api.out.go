@@ -2,9 +2,9 @@
 // -- deactivated -- // //go:build fffi_idl_code
 
 package imgui
-import "github.com/stergiotis/boxer/public/imzero/dto"
+import "github.com/h423l-dev/boxer/public/imzero/dto"
 
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/h423l-dev/boxer/public/fffi/runtime"
 /* ffiCompatibilityRecord diag={"features": {"noThrowTrue": true, "noThrowFalse": false}, "minId": 0, "maxId": 1035, "hash": 23(h'26fbee22f7e5cb61bc0b27d4ef64d773')} */
 const fffiCompatibilityRecord = "pGhmZWF0dXJlc6Jrbm9UaHJvd1RydWX1bG5vVGhyb3dGYWxzZfRlbWluSWQAZW1heElkGQQLZGhhc2jXUCb77iL35cthvAsn1O9k13M";
 
@@ -2167,7 +2167,7 @@ const (
 
 // -- deactivated -- // package imgui
 
-// -- deactivated -- // import "github.com/stergiotis/boxer/public/imzero/dto"
+// -- deactivated -- // import "github.com/h423l-dev/boxer/public/imzero/dto"
 
 func PushIsParagraphText(val dto.IsParagraphText) {
 
@@ -2247,7 +2247,7 @@ func PlotFlameV(label string, starts []float32, stops []float32, levels []uint8,
 
 // -- deactivated -- // package imgui
 
-//import "github.com/stergiotis/boxer/public/imzero/utils"
+//import "github.com/h423l-dev/boxer/public/imzero/utils"
 
 func PushFont(font ImFontPtr) {
 

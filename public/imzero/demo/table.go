@@ -8,9 +8,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/stergiotis/boxer/public/logical"
+	"github.com/h423l-dev/boxer/public/logical"
 
-	"github.com/stergiotis/boxer/public/imzero/imgui"
+	"github.com/h423l-dev/boxer/public/imzero/imgui"
 )
 
 func RenderSimpleTable() {

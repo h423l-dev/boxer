@@ -6,7 +6,7 @@ import (
 	"iter"
 	"strconv"
 
-	"github.com/stergiotis/boxer/public/containers"
+	"github.com/h423l-dev/boxer/public/containers"
 	"golang.org/x/exp/trace"
 )
 

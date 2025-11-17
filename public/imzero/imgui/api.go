@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/stergiotis/boxer/public/observability/eh/eb"
+	"github.com/h423l-dev/boxer/public/observability/eh/eb"
 )
 
 /*
